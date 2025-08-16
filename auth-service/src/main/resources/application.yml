@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: auth-service
+  profiles:
+    active: dev
+
+server:
+  port: 8081
+
+jwt:
+  issuer: auth-service
+  expiryMinutes: 120
+  # Dev secret — override in prod with env var
+  secret: ${JWT_SECRET}
