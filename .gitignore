@@ -5,3 +5,4 @@
 # IntelliJ-based IDEs
 .idea/
 *.iml
+.vscode

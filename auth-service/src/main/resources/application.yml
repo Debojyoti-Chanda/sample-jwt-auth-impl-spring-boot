@@ -11,4 +11,4 @@ jwt:
   issuer: auth-service
   expiryMinutes: 120
   # Dev secret — override in prod with env var
-  secret: ${JWT_SECRET}
+  secret: ${JWT_SECRET:Fv1ZAWa9MJ1M4xRUf1a7zbkzwR70SXTk2iGF04gNFCSjnWQiSRBEG+2xsjG2wJ+s}
